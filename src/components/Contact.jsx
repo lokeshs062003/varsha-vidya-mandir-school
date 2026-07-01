@@ -84,7 +84,7 @@ export default function Contact() {
           >
             <iframe
               title="School Location"
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3892.941600983676!2d79.5408818!3d12.651833799999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a52d7739f979e5f%3A0xd4c68385b5c68e6a!2sOxford%20Matriculation%20Higher%20secondary%20School!5e0!3m2!1sen!2sin!4v1782415557338!5m2!1sen!2sin"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3892.0656699539645!2d79.5425798!3d12.7091368!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a52d0be840cfc67%3A0x360c8d74653158b!2sPapanthangal%20-%20Nedumpirai%20Rd%2C%20Tamil%20Nadu%20604407!5e0!3m2!1sen!2sin!4v1782886617366!5m2!1sen!2sin"
               width="100%"
               height="100%"
               style={{ border: 0 }}
